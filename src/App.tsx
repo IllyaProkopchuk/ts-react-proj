@@ -1,7 +1,9 @@
+import { UsersPage } from '@/page/UsersPage'
+
 import './App.css'
 
 function App() {
-  return <div>test</div>
+  return <UsersPage />
 }
 
 export default App
